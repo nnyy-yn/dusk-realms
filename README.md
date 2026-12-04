@@ -1,8 +1,8 @@
 # 暮野诸国 / Dusk Realms
 
-正式版 **1.77.0「研究计划」**加入科技预排、农庄灌溉、常备采购和联合训练，更新多个时代的建筑及地图材质。联机新增同阵营聊天、开局前连接检测、指令回执和客方暂停请求。
+正式版 **1.84.14** 新增预制修缮包、林地择伐、削坡整地和对应的新手关。联机房主可释放离线席位，邀请替补接手原有国家。
 
-[下载 Windows x64 免安装版](https://github.com/nnyy-yn/dusk-realms/releases/download/v1.77.0/DuskRealms-1.77.0-Windows-x64.exe) · [更新说明](https://github.com/nnyy-yn/dusk-realms/releases/tag/v1.77.0) · [SHA-256 校验](https://github.com/nnyy-yn/dusk-realms/releases/download/v1.77.0/SHA256SUMS.txt)
+[下载 Windows x64 免安装版](https://github.com/nnyy-yn/dusk-realms/releases/download/v1.84.14/DuskRealms-1.84.14-Windows-x64.exe) · [最新版本与更新说明](https://github.com/nnyy-yn/dusk-realms/releases/latest) · [SHA-256 校验](https://github.com/nnyy-yn/dusk-realms/releases/download/v1.84.14/SHA256SUMS.txt)
 
 下载后直接运行。更新前请保存并关闭旧版。联机玩家请使用同一版本。
 
